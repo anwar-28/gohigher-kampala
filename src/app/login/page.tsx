@@ -64,7 +64,7 @@ export default function LoginPage() {
               className="text-2xl font-bold text-white"
               style={{ fontFamily: "Inter, sans-serif" }}
             >
-              GoHigher
+              WasteHub
             </span>
           </div>
           <h2
